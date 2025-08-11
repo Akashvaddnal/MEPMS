@@ -1,0 +1,475 @@
+[{
+  "_id": {
+    "$oid": "68876437b930d27a9122d88d"
+  },
+  "equipmentId": "eqp_005",
+  "equipmentName": "Equipment eqp_005",
+  "currentStock": 10,
+  "minRequired": 9,
+  "lastChecked": {
+    "$date": "2025-07-26T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-06T12:29:24.512Z"
+  },
+  "location": "Room 101",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "68876437b930d27a9122d88e"
+  },
+  "equipmentId": "eqp_007",
+  "equipmentName": "Equipment eqp_007",
+  "currentStock": 12,
+  "minRequired": 8,
+  "lastChecked": null,
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "68876437b930d27a9122d88f"
+  },
+  "equipmentId": "eqp_009",
+  "equipmentName": "Equipment eqp_009",
+  "currentStock": 3,
+  "minRequired": 5,
+  "lastChecked": {
+    "$date": "2025-07-27T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-07-28T19:14:56.334Z"
+  },
+  "location": "",
+  "status": "Low"
+},
+{
+  "_id": {
+    "$oid": "68876437b930d27a9122d890"
+  },
+  "equipmentId": "eqp_010",
+  "equipmentName": "Equipment eqp_010",
+  "currentStock": 5,
+  "minRequired": 10,
+  "lastChecked": {
+    "$date": "2025-07-27T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-07-28T19:14:44.317Z"
+  },
+  "location": "Room A1",
+  "status": "Critical"
+},
+{
+  "_id": {
+    "$oid": "68876437b930d27a9122d891"
+  },
+  "equipmentId": "eqp_011",
+  "equipmentName": "Equipment eqp_011",
+  "currentStock": 2,
+  "minRequired": 5,
+  "lastChecked": {
+    "$date": "2025-08-03T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-10T15:30:44.959Z"
+  },
+  "location": "Room 101",
+  "status": "Low"
+},
+{
+  "_id": {
+    "$oid": "68876437b930d27a9122d892"
+  },
+  "equipmentId": "eqp_012",
+  "equipmentName": "Equipment eqp_012",
+  "currentStock": 3,
+  "minRequired": 0,
+  "lastChecked": null,
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "68876437b930d27a9122d893"
+  },
+  "equipmentId": "eqp_015",
+  "equipmentName": "Equipment eqp_015",
+  "currentStock": 5,
+  "minRequired": 0,
+  "lastChecked": null,
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "688f9cdd38c8c4a957cb7164"
+  },
+  "equipmentId": "eqp_008",
+  "equipmentName": "Ventilator",
+  "currentStock": 14,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-03T17:31:09.184Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-03T17:31:09.184Z"
+  },
+  "location": "ICU 1",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "688faf1938c8c4a957cb7165"
+  },
+  "equipmentId": "eqp_006",
+  "equipmentName": "Dialysis Machine",
+  "currentStock": 5,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-03T18:48:57.208Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-03T18:48:57.208Z"
+  },
+  "location": "Room D1",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "688faf1d38c8c4a957cb7167"
+  },
+  "equipmentId": "eqp_010",
+  "equipmentName": "Anesthesia Machine",
+  "currentStock": 6,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-03T18:49:01.714Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-03T18:49:01.714Z"
+  },
+  "location": "OR 1",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "688faf1d38c8c4a957cb7168"
+  },
+  "equipmentId": "eqp_009",
+  "equipmentName": "Defibrillator",
+  "currentStock": 4,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-03T18:49:01.753Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-03T18:49:01.753Z"
+  },
+  "location": "Emergency Room",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "688faf1f38c8c4a957cb716b"
+  },
+  "equipmentId": "eqp_002",
+  "equipmentName": "CT Scanner",
+  "currentStock": 9,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-03T18:49:03.773Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-03T18:49:03.773Z"
+  },
+  "location": "Room A2",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "688faf2038c8c4a957cb716c"
+  },
+  "equipmentId": "eqp_014",
+  "equipmentName": "PET Scanner",
+  "currentStock": 4,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-03T18:49:04.498Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-03T18:49:04.498Z"
+  },
+  "location": "Room A3",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "689087ca38c8c4a957cb716d"
+  },
+  "equipmentId": "eqp_013",
+  "equipmentName": "Surgical Laser",
+  "currentStock": 4,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-04T10:13:30.525Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-04T10:13:30.525Z"
+  },
+  "location": "OR 2",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6890c4d5e696026f42e49ae0"
+  },
+  "equipmentId": "eqp_004",
+  "equipmentName": "X-Ray Machine",
+  "currentStock": 8,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-04T14:33:57.819Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-04T14:33:57.819Z"
+  },
+  "location": "Room B2",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6890c523e696026f42e49ae1"
+  },
+  "equipmentId": "eqp_001",
+  "equipmentName": "MRI Scanner",
+  "currentStock": 33,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-04T14:35:15.912Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-04T14:35:15.912Z"
+  },
+  "location": "Room A1",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6890cc18e696026f42e49ae2"
+  },
+  "equipmentId": "eqp_002",
+  "equipmentName": "CT Scanner",
+  "currentStock": 13,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-04T15:04:56.128Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-04T15:04:56.128Z"
+  },
+  "location": "Room A2",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6890cc18e696026f42e49ae3"
+  },
+  "equipmentId": "eqp_001",
+  "equipmentName": "MRI Scanner",
+  "currentStock": 38,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-04T15:04:56.221Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-04T15:04:56.221Z"
+  },
+  "location": "Room A1",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6891b2280d56945af9eee034"
+  },
+  "equipmentId": "eqp_005",
+  "equipmentName": "ECG Machine",
+  "currentStock": 8,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-05T07:26:32.237Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-05T07:26:32.237Z"
+  },
+  "location": "Room C1",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6891b3180d56945af9eee039"
+  },
+  "equipmentId": "eqp_011",
+  "equipmentName": "Blood Analyzer",
+  "currentStock": 4,
+  "minRequired": 6,
+  "lastChecked": {
+    "$date": "2025-08-04T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-10T15:40:17.486Z"
+  },
+  "location": "Lab 1",
+  "status": "Low"
+},
+{
+  "_id": {
+    "$oid": "6891b76646970d88b137c8b2"
+  },
+  "equipmentId": "eqp_001",
+  "equipmentName": "MRI Scanner",
+  "currentStock": 40,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-05T07:48:54.166Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-05T07:48:54.166Z"
+  },
+  "location": "Room A1",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6891b76646970d88b137c8b3"
+  },
+  "equipmentId": "eqp_008",
+  "equipmentName": "Ventilator",
+  "currentStock": 17,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-05T07:48:54.294Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-05T07:48:54.294Z"
+  },
+  "location": "ICU 1",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6891be7d46970d88b137c8b6"
+  },
+  "equipmentId": "eqp_018",
+  "equipmentName": "Autoclave",
+  "currentStock": 1,
+  "minRequired": 0,
+  "lastChecked": {
+    "$date": "2025-08-05T08:19:09.041Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-05T08:19:09.041Z"
+  },
+  "location": "Room 2",
+  "status": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6891fc52e1799bbdfc904d89"
+  },
+  "equipmentId": "eqp_004",
+  "equipmentName": "X-Ray Machine",
+  "currentStock": 9,
+  "minRequired": 14,
+  "lastChecked": {
+    "$date": "2025-08-04T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-10T15:37:35.447Z"
+  },
+  "location": "Room 4",
+  "status": "Low"
+},
+{
+  "_id": {
+    "$oid": "6892fa81628c66b31363227f"
+  },
+  "equipmentId": "eqp_001",
+  "equipmentName": "MRI Scanner",
+  "currentStock": 10,
+  "minRequired": 15,
+  "lastChecked": {
+    "$date": "2025-08-05T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-06T06:47:29.895Z"
+  },
+  "location": "Room 102",
+  "status": "Low"
+},
+{
+  "_id": {
+    "$oid": "68932e620e4ddc5ac67b7bdb"
+  },
+  "equipmentId": "eqp_004",
+  "equipmentName": "X-Ray Machine",
+  "currentStock": 14,
+  "minRequired": 15,
+  "lastChecked": {
+    "$date": "2025-08-05T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-10T11:33:19.608Z"
+  },
+  "location": "Room B2",
+  "status": "Low"
+},
+{
+  "_id": {
+    "$oid": "689349ac0e4ddc5ac67b7bdd"
+  },
+  "equipmentId": "eqp_003",
+  "equipmentName": "Ultrasound Machine",
+  "currentStock": 5,
+  "minRequired": 7,
+  "lastChecked": {
+    "$date": "2025-08-05T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-06T13:05:09.840Z"
+  },
+  "location": "Room B1",
+  "status": "Low"
+},
+{
+  "_id": {
+    "$oid": "689882a7a51d88f24c0f32d3"
+  },
+  "equipmentId": "eqp_001",
+  "equipmentName": "MRI Scanner",
+  "currentStock": 10,
+  "minRequired": 19,
+  "lastChecked": {
+    "$date": "2025-08-09T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-10T11:29:43.515Z"
+  },
+  "location": "Room 102",
+  "status": "Low"
+},
+{
+  "_id": {
+    "$oid": "6898baacaacd02334256d827"
+  },
+  "equipmentId": "eqp_004",
+  "equipmentName": "X-Ray Machine",
+  "currentStock": 5,
+  "minRequired": 9,
+  "lastChecked": {
+    "$date": "2025-08-09T18:30:00.000Z"
+  },
+  "lastUpdated": {
+    "$date": "2025-08-10T15:28:44.589Z"
+  },
+  "location": "Radiology",
+  "status": "Low"
+}]

@@ -1,0 +1,766 @@
+[{
+  "_id": {
+    "$oid": "6888a2ee83ce492534fbc05a"
+  },
+  "equipmentId": "eqp_012",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "technicianId": "EMP006",
+  "issueDescription": "Not working ",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-29T10:31:10.766Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-30T09:06:19.793Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "The issue is resolved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6889e138e2ef934a5fdc2796"
+  },
+  "equipmentId": "eqp_005",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "technicianId": "EMP006",
+  "issueDescription": "Not working",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T09:09:11.988Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-30T09:10:49.622Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "This issue has been resolved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6889f01de2ef934a5fdc2797"
+  },
+  "equipmentId": "eqp_012",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "technicianId": "EMP006",
+  "issueDescription": "Monitor Screen is not working properly",
+  "status": "In Progress",
+  "reportedAt": {
+    "$date": "2025-07-30T10:12:45.099Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6889f02ee2ef934a5fdc2798"
+  },
+  "equipmentId": "eqp_002",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "technicianId": "EMP006",
+  "issueDescription": "Not working",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T10:13:02.335Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-30T10:29:35.060Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "The issue is resolved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6889fce4eb0eb2d2c8871eb3"
+  },
+  "equipmentId": "eqp_004",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "not working\n",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T11:07:16.452Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-30T11:41:46.748Z"
+  },
+  "maintenanceType": "Preventive",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6889fcf7eb0eb2d2c8871eb4"
+  },
+  "equipmentId": "eqp_008",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "need service",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T11:07:35.392Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-31T07:35:57.344Z"
+  },
+  "maintenanceType": "Preventive",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6889fd03eb0eb2d2c8871eb5"
+  },
+  "equipmentId": "eqp_012",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "need service",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T11:07:47.353Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-02T19:01:47.802Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "in progress",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688a0055eb0eb2d2c8871eb6"
+  },
+  "equipmentId": "eqp_017",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "not working\n",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T11:21:57.468Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-04T07:07:41.672Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "resolved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688a0061eb0eb2d2c8871eb7"
+  },
+  "equipmentId": "eqp_018",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "sdfsdf",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T11:22:09.368Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-31T08:24:00.002Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "reslved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688a006ceb0eb2d2c8871eb8"
+  },
+  "equipmentId": "eqp_016",
+  "reportedBy": "Inventory Manager",
+  "issueDescription": "asdreegfdf",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-07-30T11:22:20.165Z"
+  },
+  "maintenanceType": "Preventive"
+},
+{
+  "_id": {
+    "$oid": "688a0078eb0eb2d2c8871eb9"
+  },
+  "equipmentId": "eqp_015",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "sddwqq3",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T11:22:32.151Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-04T07:20:11.461Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "in prgres",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688a0084eb0eb2d2c8871eba"
+  },
+  "equipmentId": "eqp_013",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "asddf232455",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T11:22:44.964Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-04T07:13:48.279Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "in progress",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688a0092eb0eb2d2c8871ebb"
+  },
+  "equipmentId": "eqp_011",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "sdeer33456",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T11:22:58.012Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-04T07:13:08.922Z"
+  },
+  "maintenanceType": "Preventive",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688a00a1eb0eb2d2c8871ebc"
+  },
+  "equipmentId": "eqp_009",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "sdfew",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T11:23:13.106Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-31T07:08:14.483Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "in progress",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688a7ca516beada781a56451"
+  },
+  "equipmentId": "eqp_005",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "technicianId": "EMP004",
+  "issueDescription": "not working",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-30T20:12:21.347Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-31T08:30:11.694Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "resolved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688b1d0dc3e905612aae8315"
+  },
+  "equipmentId": "eqp_008",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "need Maintenance",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-31T07:36:45.106Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-31T08:18:27.279Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "Resolved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688b283ac3e905612aae8316"
+  },
+  "equipmentId": "eqp_018",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "Not working",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-31T08:24:26.348Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-31T08:25:59.436Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "Resolved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688b29aec3e905612aae8317"
+  },
+  "equipmentId": "eqp_005",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "Issue",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-31T08:30:38.805Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-07-31T08:32:48.318Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "Resolved the Issue",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688b40fcc3e905612aae8318"
+  },
+  "equipmentId": "eqp_006",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "need maintenance",
+  "status": "In Progress",
+  "reportedAt": {
+    "$date": "2025-07-31T10:10:03.966Z"
+  },
+  "maintenanceType": "Preventive",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688b41c4c3e905612aae8319"
+  },
+  "equipmentId": "eqp_007",
+  "reportedBy": "Inventory Manager",
+  "issueDescription": "maintenace",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-07-31T10:13:24.119Z"
+  },
+  "maintenanceType": "Preventive"
+},
+{
+  "_id": {
+    "$oid": "688b4312dd88094a3cf259d5"
+  },
+  "equipmentId": "eqp_014",
+  "reportedBy": "Inventory Manager",
+  "issueDescription": "not working",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-07-31T10:18:58.645Z"
+  },
+  "maintenanceType": "Corrective"
+},
+{
+  "_id": {
+    "$oid": "688b5830dd88094a3cf259d6"
+  },
+  "equipmentId": "eqp_010",
+  "reportedBy": "Inventory Manager",
+  "technicianId": "EMP004",
+  "issueDescription": "jskjnd",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-07-31T11:49:04.188Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-06T04:34:47.141Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "in progress",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688b5a3bdd88094a3cf259d7"
+  },
+  "equipmentId": "eqp_015",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "technicianId": "EMP004",
+  "issueDescription": "not working",
+  "status": "In Progress",
+  "reportedAt": {
+    "$date": "2025-07-31T11:57:47.916Z"
+  },
+  "maintenanceType": "Preventive",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "688e60ff28f3ddfbea3f6238"
+  },
+  "equipmentId": "eqp_002",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "technicianId": "EMP004",
+  "issueDescription": "not working",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-08-02T19:03:27.487Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-02T19:04:32.616Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "ggg",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6890e527f117e93086662ef1"
+  },
+  "equipmentId": "eqp_001",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "issueDescription": "not working",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-04T16:51:51.464Z"
+  },
+  "maintenanceType": "Corrective"
+},
+{
+  "_id": {
+    "$oid": "6891e81de1799bbdfc904d86"
+  },
+  "equipmentId": "eqp_001",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "issueDescription": "not working",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-05T11:16:45.311Z"
+  },
+  "maintenanceType": "Corrective"
+},
+{
+  "_id": {
+    "$oid": "6891e9e2e1799bbdfc904d87"
+  },
+  "equipmentId": "eqp_001",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "issueDescription": "not working",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-05T11:24:18.225Z"
+  },
+  "maintenanceType": "Preventive"
+},
+{
+  "_id": {
+    "$oid": "6891ebf0e1799bbdfc904d88"
+  },
+  "equipmentId": "6891b1a80d56945af9eee02c",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "issueDescription": "not working",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-05T11:33:04.729Z"
+  },
+  "maintenanceType": "Corrective"
+},
+{
+  "_id": {
+    "$oid": "68924fb87287050e5cc14d09"
+  },
+  "unitId": "6891b1a80d56945af9eee02e",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "issueDescription": "not working",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-05T18:38:48.667Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": ""
+},
+{
+  "_id": {
+    "$oid": "689251769de96b623f4520de"
+  },
+  "equipmentId": "eqp_005",
+  "unitId": "6891b1a80d56945af9eee02c",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "technicianId": "EMP004",
+  "issueDescription": "over heating",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-08-05T18:46:14.479Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-06T05:19:52.817Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "resolve it",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6892e6b6628c66b31363227e"
+  },
+  "equipmentId": "eqp_004",
+  "unitId": "eqp_004-1754397766003",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "technicianId": "EMP004",
+  "issueDescription": "some isssue",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-08-06T05:23:02.083Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-06T05:27:32.975Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "Issue resolved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "689330100e4ddc5ac67b7bdc"
+  },
+  "equipmentId": "eqp_004",
+  "unitId": "eqp_004-3-1754476130024",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "issueDescription": "not working",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-06T10:36:00.045Z"
+  },
+  "maintenanceType": "Preventive"
+},
+{
+  "_id": {
+    "$oid": "68934ba0c780f086bfd1e7b8"
+  },
+  "unitId": "eqp_001-2-1754380133884",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "technicianId": "EMP004",
+  "issueDescription": "not working",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-08-06T12:33:36.735Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-06T12:37:26.187Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "issue resolved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "68934e560e4ddc5ac67b7bde"
+  },
+  "equipmentId": "eqp_003",
+  "unitId": "eqp_003-5-1754483115977",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "issueDescription": "over heating",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-06T12:45:10.585Z"
+  },
+  "maintenanceType": "Preventive"
+},
+{
+  "_id": {
+    "$oid": "6897972d46c72f648087c023"
+  },
+  "unitId": "6891b3180d56945af9eee038",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "issueDescription": "over heating",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-09T18:45:01.427Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": ""
+},
+{
+  "_id": {
+    "$oid": "689799bb46c72f648087c024"
+  },
+  "equipmentId": "",
+  "unitId": "6891b1a80d56945af9eee02e",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "issueDescription": "not working",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-09T18:55:55.009Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": ""
+},
+{
+  "_id": {
+    "$oid": "68979a0246c72f648087c025"
+  },
+  "equipmentId": "eqp_004",
+  "unitId": "eqp_004-1754397766003",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "issueDescription": "over heating",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-09T18:57:06.248Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": ""
+},
+{
+  "_id": {
+    "$oid": "68988515f509d2390064186f"
+  },
+  "equipmentId": "eqp_004",
+  "unitId": "eqp_004-1754397766003",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "issueDescription": "not working",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-10T11:40:05.668Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": ""
+},
+{
+  "_id": {
+    "$oid": "689886e6a51d88f24c0f32d4"
+  },
+  "equipmentId": "eqp_001",
+  "reportedBy": "Inventory manager",
+  "department": "Inventory",
+  "technicianId": "EMP004",
+  "issueDescription": "not working well",
+  "status": "Accepted",
+  "reportedAt": {
+    "$date": "2025-08-10T00:00:00.000Z"
+  },
+  "maintenanceType": "Calibration",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6898880ba51d88f24c0f32d5"
+  },
+  "equipmentId": "eqp_001",
+  "unitId": "6891a3b6ea064b813f9a194b",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "technicianId": "EMP004",
+  "issueDescription": "not working check it has some issue",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-08-10T11:52:43.500Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-10T12:23:53.558Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "In Progress",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6898888ea51d88f24c0f32d6"
+  },
+  "equipmentId": "eqp_008",
+  "unitId": "eqp_008-3-1754380134196",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "technicianId": "EMP004",
+  "issueDescription": "some issue",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-08-10T11:54:54.872Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-10T12:21:43.934Z"
+  },
+  "maintenanceType": "Preventive",
+  "maintenanceNotes": "Issue Resolved",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6898c279ab186d9f74fa2272"
+  },
+  "equipmentId": "eqp_005",
+  "unitId": "6891b1a80d56945af9eee02e",
+  "reportedBy": "Akash",
+  "department": "Cardiology",
+  "technicianId": "EMP004",
+  "issueDescription": "over heating",
+  "status": "Resolved",
+  "reportedAt": {
+    "$date": "2025-08-10T16:02:01.882Z"
+  },
+  "resolvedAt": {
+    "$date": "2025-08-10T16:08:57.286Z"
+  },
+  "maintenanceType": "Corrective",
+  "maintenanceNotes": "something",
+  "accepted": true
+},
+{
+  "_id": {
+    "$oid": "6899b13daacd02334256d82d"
+  },
+  "equipmentId": "eqp_001",
+  "unitId": "6891a3b6ea064b813f9a194b",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "issueDescription": "some issue",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-11T09:00:45.426Z"
+  },
+  "maintenanceType": "Preventive"
+},
+{
+  "_id": {
+    "$oid": "6899bc56aacd02334256d82f"
+  },
+  "equipmentId": "eqp_001",
+  "unitId": "eqp_001-1-1754380133884",
+  "reportedBy": "Inventory Manager",
+  "department": "Inventory",
+  "issueDescription": "isuue",
+  "status": "Pending",
+  "reportedAt": {
+    "$date": "2025-08-11T09:48:06.359Z"
+  },
+  "maintenanceType": "Preventive"
+}]

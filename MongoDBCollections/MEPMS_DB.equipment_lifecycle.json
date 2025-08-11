@@ -1,0 +1,355 @@
+[{
+  "_id": {
+    "$oid": "68978f0e64cf21970cbd0860"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "6891ad230d56945af9eee02b",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 1,
+  "total_maintenance_cost": 1000,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "last_maintenance_date": {
+    "$date": "2025-08-10T16:12:01.442Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-11-10T16:12:01.442Z"
+  },
+  "mainteneceDoneBy": "EMP004",
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978f1e64cf21970cbd0861"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "6891a3b6ea064b813f9a194b",
+  "maintenance_count": 1,
+  "total_maintenance_cost": 0,
+  "last_maintenance_date": {
+    "$date": "2025-08-10T12:23:53.558Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-11-10T12:23:53.558Z"
+  },
+  "mainteneceDoneBy": "EMP004",
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978f2964cf21970cbd0862"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-2-1754380133884",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:10:49.740Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978f3264cf21970cbd0863"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-3-1754380133885",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:10:58.735Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978f4064cf21970cbd0864"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-1-1754380133884",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:11:12.445Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978f4e64cf21970cbd0865"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-4-1754380133885",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:11:26.300Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978fac64cf21970cbd0866"
+  },
+  "equipment_id": "eqp_003",
+  "unitId": "eqp_003-3-1754483115977",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:13:00.164Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978fb664cf21970cbd0867"
+  },
+  "equipment_id": "eqp_003",
+  "unitId": "eqp_003-2-1754483115976",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:13:10.748Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978fbf64cf21970cbd0868"
+  },
+  "equipment_id": "eqp_003",
+  "unitId": "eqp_003-4-1754483115977",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:13:19.339Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978fc764cf21970cbd0869"
+  },
+  "equipment_id": "eqp_003",
+  "unitId": "eqp_003-4-1754483115977",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:13:27.102Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978fce64cf21970cbd086a"
+  },
+  "equipment_id": "eqp_003",
+  "unitId": "eqp_003-5-1754483115977",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:13:34.637Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "68978fe564cf21970cbd086b"
+  },
+  "equipment_id": "eqp_003",
+  "unitId": "eqp_003-1-1754483115975",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:13:57.607Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "6897900264cf21970cbd086c"
+  },
+  "equipment_id": "eqp_004",
+  "unitId": "eqp_004-1754397766003",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:14:26.597Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "6897901d64cf21970cbd086d"
+  },
+  "equipment_id": "eqp_004",
+  "unitId": "eqp_004-3-1754476130024",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-09T18:14:53.602Z"
+  },
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "6897902664cf21970cbd086e"
+  },
+  "equipment_id": "eqp_004",
+  "unitId": "eqp_004-5-1754476130025",
+  "acquisition_date": {
+    "$date": "2025-08-09T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-09T00:00:00.000Z"
+  },
+  "maintenance_count": 1,
+  "total_maintenance_cost": 1000,
+  "warranty_expiry": {
+    "$date": "2026-08-09T00:00:00.000Z"
+  },
+  "last_maintenance_date": {
+    "$date": "2025-08-10T11:57:17.032Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-11-10T11:57:17.032Z"
+  },
+  "mainteneceDoneBy": "EMP004",
+  "status": "Scheduled"
+},
+{
+  "_id": {
+    "$oid": "6899cd454c63abe5546b9720"
+  },
+  "equipment_id": "eqp_014",
+  "unitId": "eqp_014-4-1754841101489",
+  "acquisition_date": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "expected_end_of_life": {
+    "$date": "2030-08-11T00:00:00.000Z"
+  },
+  "maintenance_count": 0,
+  "total_maintenance_cost": 0,
+  "warranty_expiry": {
+    "$date": "2026-08-11T00:00:00.000Z"
+  },
+  "nextMaintenanceDate": {
+    "$date": "2025-09-11T11:04:00.589Z"
+  },
+  "status": "Scheduled"
+}]

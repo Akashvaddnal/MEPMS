@@ -1,0 +1,454 @@
+[{
+  "_id": {
+    "$oid": "68851e99eb9ede6682ed6a32"
+  },
+  "po_id": "68851e99eb9ede6682ed6a30",
+  "equipment_id": "eqp_001",
+  "quantity": 5,
+  "unit_price": 250000,
+  "total": 1250000
+},
+{
+  "_id": {
+    "$oid": "68851ef9eb9ede6682ed6a33"
+  },
+  "po_id": "68851995eb9ede6682ed6a2a",
+  "equipment_id": "eqp_001",
+  "quantity": 5,
+  "unit_price": 500000,
+  "total": 2500000
+},
+{
+  "_id": {
+    "$oid": "68851e99eb9ede6682ed6a34"
+  },
+  "po_id": "68851e99eb9ede6682ed6a32",
+  "equipment_id": "eqp_006",
+  "quantity": 2,
+  "unit_price": 1600000,
+  "total": 3200000
+},
+{
+  "_id": {
+    "$oid": "688612671f364abc2dcc4f9f"
+  },
+  "po_id": "688612671f364abc2dcc4f9b",
+  "equipment_id": "eqp_009",
+  "quantity": 4,
+  "unit_price": 249999.99,
+  "total": 999999.96
+},
+{
+  "_id": {
+    "$oid": "688612671f364abc2dcc4f9e"
+  },
+  "po_id": "688612671f364abc2dcc4f9b",
+  "equipment_id": "eqp_010",
+  "quantity": 3,
+  "unit_price": 25000,
+  "total": 75000
+},
+{
+  "_id": {
+    "$oid": "68875858bb8dc82d035f7378"
+  },
+  "po_id": "68875857bb8dc82d035f7376",
+  "equipment_id": "eqp_002",
+  "quantity": 3,
+  "unit_price": 500000,
+  "total": 1500000
+},
+{
+  "_id": {
+    "$oid": "688766ecbb8dc82d035f7380"
+  },
+  "po_id": "688766ecbb8dc82d035f737e",
+  "equipment_id": "eqp_002",
+  "quantity": 3,
+  "unit_price": 500000,
+  "total": 1500000
+},
+{
+  "_id": {
+    "$oid": "6887673abb8dc82d035f7386"
+  },
+  "po_id": "6887673abb8dc82d035f7384",
+  "equipment_id": "eqp_002",
+  "quantity": 3,
+  "unit_price": 500000,
+  "total": 1500000
+},
+{
+  "_id": {
+    "$oid": "68876b2ebb8dc82d035f738a"
+  },
+  "po_id": "68851995eb9ede6682ed6a2a",
+  "equipment_id": "eqp_001",
+  "quantity": 5,
+  "unit_price": 500000,
+  "total": 2500000
+},
+{
+  "_id": {
+    "$oid": "688f974247be2f662cbf605c"
+  },
+  "po_id": "68851e99eb9ede6682ed6a30",
+  "equipment_id": "eqp_001",
+  "quantity": 5,
+  "unit_price": 250000,
+  "total": 1250000
+},
+{
+  "_id": {
+    "$oid": "688f9cb047be2f662cbf605f"
+  },
+  "po_id": "688f9cb047be2f662cbf605d",
+  "equipment_id": "eqp_008",
+  "quantity": 7,
+  "unit_price": 500000,
+  "total": 3500000
+},
+{
+  "_id": {
+    "$oid": "688f9cd047be2f662cbf6060"
+  },
+  "po_id": "688f9cb047be2f662cbf605d",
+  "equipment_id": "eqp_008",
+  "quantity": 7,
+  "unit_price": 500000,
+  "total": 3500000
+},
+{
+  "_id": {
+    "$oid": "688faf1947be2f662cbf6084"
+  },
+  "po_id": "688542e03f6fcc89ab1db6aa",
+  "equipment_id": "eqp_006",
+  "quantity": 5,
+  "unit_price": 500000
+},
+{
+  "_id": {
+    "$oid": "688faf1c47be2f662cbf6085"
+  },
+  "po_id": "6886118a1f364abc2dcc4f98",
+  "equipment_id": "eqp_001",
+  "quantity": 5,
+  "unit_price": 500000
+},
+{
+  "_id": {
+    "$oid": "688faf1d47be2f662cbf6086"
+  },
+  "po_id": "688766e2bb8dc82d035f7379",
+  "equipment_id": "eqp_010",
+  "quantity": 3,
+  "unit_price": 25000
+},
+{
+  "_id": {
+    "$oid": "688faf1d47be2f662cbf6087"
+  },
+  "po_id": "688766e2bb8dc82d035f7379",
+  "equipment_id": "eqp_009",
+  "quantity": 4,
+  "unit_price": 249999.99
+},
+{
+  "_id": {
+    "$oid": "688faf1e47be2f662cbf6088"
+  },
+  "po_id": "68876715bb8dc82d035f7381",
+  "equipment_id": "eqp_002",
+  "quantity": 3,
+  "unit_price": 500000,
+  "total": 0
+},
+{
+  "_id": {
+    "$oid": "688faf1f47be2f662cbf6089"
+  },
+  "po_id": "6888ae2af3dd6e34f5471fdc",
+  "equipment_id": "eqp_004",
+  "quantity": 5,
+  "unit_price": 50000000,
+  "total": 0
+},
+{
+  "_id": {
+    "$oid": "688faf1f47be2f662cbf608a"
+  },
+  "po_id": "688f85bd47be2f662cbf6057",
+  "equipment_id": "eqp_002",
+  "quantity": 1,
+  "unit_price": 500000
+},
+{
+  "_id": {
+    "$oid": "688faf2047be2f662cbf608b"
+  },
+  "po_id": "688f9fea47be2f662cbf6065",
+  "equipment_id": "eqp_014",
+  "quantity": 4,
+  "unit_price": 490000
+},
+{
+  "_id": {
+    "$oid": "689087ca1fada0d6029a4602"
+  },
+  "po_id": "688f854647be2f662cbf6053",
+  "equipment_id": "eqp_013",
+  "quantity": 4,
+  "unit_price": 1000000,
+  "total": 0
+},
+{
+  "_id": {
+    "$oid": "6890c4d6a9a4cf50b40af8da"
+  },
+  "po_id": "68851e99eb9ede6682ed6a31",
+  "equipment_id": "eqp_004",
+  "quantity": 3,
+  "unit_price": 600000,
+  "total": 0
+},
+{
+  "_id": {
+    "$oid": "6890c523a9a4cf50b40af8db"
+  },
+  "po_id": "po_001",
+  "equipment_id": "eqp_001",
+  "quantity": 7,
+  "unit_price": 500000,
+  "total": 0
+},
+{
+  "_id": {
+    "$oid": "6890cc18a9a4cf50b40af8e4"
+  },
+  "po_id": "6890cbafa9a4cf50b40af8dd",
+  "equipment_id": "eqp_002",
+  "quantity": 4,
+  "unit_price": 500000,
+  "total": 0
+},
+{
+  "_id": {
+    "$oid": "6891b22ba9a4cf50b40af8e9"
+  },
+  "po_id": "6891ae62a9a4cf50b40af8e5",
+  "equipment_id": "eqp_005",
+  "quantity": 4,
+  "unit_price": 25000,
+  "total": 0
+},
+{
+  "_id": {
+    "$oid": "6891b31aa9a4cf50b40af8ee"
+  },
+  "po_id": "6891b2b7a9a4cf50b40af8ea",
+  "equipment_id": "eqp_011",
+  "quantity": 4,
+  "unit_price": 50000,
+  "total": 0
+},
+{
+  "_id": {
+    "$oid": "6891b768a9a4cf50b40af8f6"
+  },
+  "po_id": "6891b670a9a4cf50b40af8ef",
+  "equipment_id": "eqp_008",
+  "quantity": 3,
+  "unit_price": 250000,
+  "total": 0
+},
+{
+  "_id": {
+    "$oid": "6891b768a9a4cf50b40af8f7"
+  },
+  "po_id": "6891b670a9a4cf50b40af8ef",
+  "equipment_id": "eqp_001",
+  "quantity": 4,
+  "unit_price": 50000,
+  "total": 0
+},
+{
+  "_id": {
+    "$oid": "68932e65cc2c09769db9aed9"
+  },
+  "po_id": "68932ab5cc2c09769db9aed2",
+  "equipment_id": "eqp_004",
+  "quantity": 5,
+  "unit_price": 5000000,
+  "total": 25000000
+},
+{
+  "_id": {
+    "$oid": "689349afcc2c09769db9aede"
+  },
+  "po_id": "6893486acc2c09769db9aeda",
+  "equipment_id": "eqp_003",
+  "quantity": 5,
+  "unit_price": 500000,
+  "total": 2500000
+},
+{
+  "_id": {
+    "$oid": "6898bb573a11dfed3c008774"
+  },
+  "po_id": "6898bb573a11dfed3c008772",
+  "equipment_id": "eqp_013",
+  "quantity": 5,
+  "unit_price": 25000,
+  "total": 125000
+},
+{
+  "_id": {
+    "$oid": "6898bd3e3a11dfed3c00877b"
+  },
+  "po_id": "6898bd3e3a11dfed3c008779",
+  "equipment_id": "eqp_001",
+  "quantity": 5,
+  "unit_price": 250000,
+  "total": 1250000
+},
+{
+  "_id": {
+    "$oid": "6898c00f3a11dfed3c008783"
+  },
+  "po_id": "6898bfb03a11dfed3c00877f",
+  "equipment_id": "eqp_014",
+  "quantity": 5,
+  "unit_price": 25000,
+  "total": 125000
+},
+{
+  "_id": {
+    "$oid": "689975a93a11dfed3c008789"
+  },
+  "po_id": "6898bc733a11dfed3c008775",
+  "equipment_id": "eqp_001",
+  "quantity": 5,
+  "unit_price": 25000,
+  "total": 125000
+},
+{
+  "_id": {
+    "$oid": "689975ca3a11dfed3c00878a"
+  },
+  "po_id": "6898b9d53a11dfed3c00876d",
+  "equipment_id": "eqp_004",
+  "quantity": 1,
+  "unit_price": 50000,
+  "total": 50000
+},
+{
+  "_id": {
+    "$oid": "689977653a11dfed3c00878c"
+  },
+  "po_id": "689973d03a11dfed3c008786",
+  "equipment_id": "eqp_008",
+  "quantity": 5,
+  "unit_price": 40000,
+  "total": 200000
+},
+{
+  "_id": {
+    "$oid": "68997a803a11dfed3c00879a"
+  },
+  "po_id": "689979df3a11dfed3c008790",
+  "equipment_id": "eqp_001",
+  "quantity": 4,
+  "unit_price": 40000,
+  "total": 160000
+},
+{
+  "_id": {
+    "$oid": "68997a803a11dfed3c00879b"
+  },
+  "po_id": "689979df3a11dfed3c008790",
+  "equipment_id": "eqp_002",
+  "quantity": 5,
+  "unit_price": 30000,
+  "total": 150000
+},
+{
+  "_id": {
+    "$oid": "68997a803a11dfed3c00879c"
+  },
+  "po_id": "689979df3a11dfed3c008790",
+  "equipment_id": "eqp_003",
+  "quantity": 5,
+  "unit_price": 25000,
+  "total": 125000
+},
+{
+  "_id": {
+    "$oid": "689989a93a11dfed3c0087a2"
+  },
+  "po_id": "6899802e3a11dfed3c00879d",
+  "equipment_id": "eqp_014",
+  "quantity": 2,
+  "unit_price": 500000,
+  "total": 1000000
+},
+{
+  "_id": {
+    "$oid": "68998b1c3a11dfed3c0087a5"
+  },
+  "po_id": "68998b1c3a11dfed3c0087a3",
+  "equipment_id": "eqp_008",
+  "quantity": 4,
+  "unit_price": 50000,
+  "total": 200000
+},
+{
+  "_id": {
+    "$oid": "68998da43a11dfed3c0087a7"
+  },
+  "po_id": "689978da3a11dfed3c00878d",
+  "equipment_id": "eqp_001",
+  "quantity": 5,
+  "unit_price": 30000,
+  "total": 150000
+},
+{
+  "_id": {
+    "$oid": "68999a173a11dfed3c0087ac"
+  },
+  "po_id": "689999443a11dfed3c0087a8",
+  "equipment_id": "eqp_008",
+  "quantity": 5,
+  "unit_price": 50000,
+  "total": 250000
+},
+{
+  "_id": {
+    "$oid": "6899b9d13a11dfed3c0087af"
+  },
+  "po_id": "68932b59cc2c09769db9aed5",
+  "equipment_id": "eqp_005",
+  "quantity": 9,
+  "unit_price": 400000,
+  "total": 3600000
+},
+{
+  "_id": {
+    "$oid": "6899ba3c3a11dfed3c0087b3"
+  },
+  "po_id": "6899ba3c3a11dfed3c0087b0",
+  "equipment_id": "eqp_005",
+  "quantity": 4,
+  "unit_price": 30000,
+  "total": 120000
+},
+{
+  "_id": {
+    "$oid": "6899ba3c3a11dfed3c0087b4"
+  },
+  "po_id": "6899ba3c3a11dfed3c0087b0",
+  "equipment_id": "eqp_004",
+  "quantity": 3,
+  "unit_price": 25000,
+  "total": 75000
+}]

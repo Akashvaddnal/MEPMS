@@ -1,0 +1,418 @@
+[{
+  "_id": {
+    "$oid": "6892139c7287050e5cc14d08"
+  },
+  "equipment_id": "eqp_004",
+  "unitId": "eqp_004-1754397766003",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-08-05T19:52:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-06T12:41:11.467Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Released"
+},
+{
+  "_id": {
+    "$oid": "68926c44732114e7948e5d3f"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-2-1754380133884",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "usage_end": {
+    "$date": "9999-12-31T23:59:59.000Z"
+  },
+  "department": "Biomedical Engineering",
+  "purpose": "Maintenance usage"
+},
+{
+  "_id": {
+    "$oid": "6892793d7287050e5cc14d0b"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-2-1754380133884",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-08-13T03:05:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-11-19T03:05:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "68927cc6732114e7948e5d43"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-2-1754380133884",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-05T21:51:02.246Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-05T21:51:02.246Z"
+  },
+  "department": "Biomedical Engineering",
+  "purpose": "Maintenance usage",
+  "status": "Released"
+},
+{
+  "_id": {
+    "$oid": "68928099732114e7948e5d44"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-2-1754380133884",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-05T22:07:21.280Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-05T21:51:02.246Z"
+  },
+  "department": "Biomedical Engineering",
+  "purpose": "Maintenance usage",
+  "status": "Released"
+},
+{
+  "_id": {
+    "$oid": "689281da732114e7948e5d46"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-3-1754380133885",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-05T22:12:42.758Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-05T22:39:20.488Z"
+  },
+  "department": "Biomedical Engineering",
+  "purpose": "Maintenance usage",
+  "status": "Released"
+},
+{
+  "_id": {
+    "$oid": "6892e77ca52f7926db37d178"
+  },
+  "equipment_id": "eqp_004",
+  "unitId": "eqp_004-1754397766003",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-06T05:26:20.856Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-06T05:27:33.083Z"
+  },
+  "department": "dept_003",
+  "status": "Released"
+},
+{
+  "_id": {
+    "$oid": "68934b28c780f086bfd1e7b7"
+  },
+  "equipment_id": "eqp_005",
+  "unitId": "6891b1a80d56945af9eee02d",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-08-06T18:01:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-21T18:01:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "68934c773ec79e53e3ead37a"
+  },
+  "unitId": "eqp_001-2-1754380133884",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-06T12:37:11.045Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-06T12:37:26.315Z"
+  },
+  "department": "dept_003",
+  "status": "Released"
+},
+{
+  "_id": {
+    "$oid": "68934cdd3ec79e53e3ead37b"
+  },
+  "equipment_id": "eqp_004",
+  "unitId": "eqp_004-1754397766003",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-06T12:38:53.228Z"
+  },
+  "usage_end": {
+    "$date": "9999-12-31T23:59:59.000Z"
+  },
+  "department": "Biomedical Engineering",
+  "purpose": "Maintenance usage",
+  "status": "Under Maintenance"
+},
+{
+  "_id": {
+    "$oid": "689449ea46c72f648087c01c"
+  },
+  "equipment_id": "eqp_011",
+  "unitId": "6891b3180d56945af9eee038",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-08-08T12:08:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-12T12:08:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "68944a8f46c72f648087c01d"
+  },
+  "equipment_id": "eqp_011",
+  "unitId": "6891b3180d56945af9eee038",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-08-08T12:08:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-12T12:08:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "68944cd946c72f648087c01e"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-3-1754380133885",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-08-07T12:50:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-14T12:21:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "68944d8f46c72f648087c01f"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-2-1754380133884",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-08-09T12:23:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-12T12:23:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "68944e7e46c72f648087c020"
+  },
+  "equipment_id": "eqp_005",
+  "unitId": "6891b1a80d56945af9eee02d",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-08-22T12:27:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-29T12:27:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "68944f0b46c72f648087c021"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-3-1754380133885",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-08-31T12:30:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-09-09T12:30:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "68944fef46c72f648087c022"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-3-1754380133885",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-09-10T12:34:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-09-17T12:34:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "68987de5f509d2390064186d"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "eqp_001-3-1754380133885",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-11-10T16:39:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-12-11T16:39:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "6898809df509d2390064186e"
+  },
+  "equipment_id": "eqp_011",
+  "unitId": "6891b3180d56945af9eee038",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-08-27T16:50:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-30T16:50:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "for patrient Diagnostic",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "689888cb216f5f981f3ad92e"
+  },
+  "equipment_id": "eqp_004",
+  "unitId": "eqp_004-5-1754476130025",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-10T11:55:55.513Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-10T11:57:17.155Z"
+  },
+  "department": "Biomedical Engineering",
+  "purpose": "Maintenance usage",
+  "status": "Released"
+},
+{
+  "_id": {
+    "$oid": "68988e9f216f5f981f3ad92f"
+  },
+  "equipment_id": "eqp_008",
+  "unitId": "eqp_008-3-1754380134196",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-10T12:20:47.565Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-10T12:21:44.028Z"
+  },
+  "department": "dept_005",
+  "status": "Released"
+},
+{
+  "_id": {
+    "$oid": "68988f2f216f5f981f3ad930"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "6891a3b6ea064b813f9a194b",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-10T12:23:11.158Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-10T12:23:53.625Z"
+  },
+  "department": "dept_001",
+  "status": "Released"
+},
+{
+  "_id": {
+    "$oid": "6898c1feab186d9f74fa2271"
+  },
+  "equipment_id": "eqp_005",
+  "unitId": "6891b1a80d56945af9eee02d",
+  "reserved_by": "Akash",
+  "usage_start": {
+    "$date": "2025-12-03T21:29:00.000Z"
+  },
+  "usage_end": {
+    "$date": "2025-12-31T21:29:00.000Z"
+  },
+  "department": "Cardiology",
+  "purpose": "need for Scanning",
+  "status": "Reserved"
+},
+{
+  "_id": {
+    "$oid": "6898c2cbaf14582741d4e655"
+  },
+  "equipment_id": "eqp_005",
+  "unitId": "6891b1a80d56945af9eee02e",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-10T16:03:23.002Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-10T16:08:57.375Z"
+  },
+  "department": "dept_003",
+  "status": "Released"
+},
+{
+  "_id": {
+    "$oid": "6898c490af14582741d4e656"
+  },
+  "equipment_id": "eqp_001",
+  "unitId": "6891ad230d56945af9eee02b",
+  "reserved_by": "EMP004",
+  "usage_start": {
+    "$date": "2025-08-10T16:10:56.384Z"
+  },
+  "usage_end": {
+    "$date": "2025-08-10T16:12:01.740Z"
+  },
+  "department": "Biomedical Engineering",
+  "purpose": "Maintenance usage",
+  "status": "Released"
+}]
