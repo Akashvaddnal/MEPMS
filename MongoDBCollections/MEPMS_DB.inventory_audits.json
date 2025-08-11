@@ -1,0 +1,258 @@
+[{
+  "_id": "ia_001",
+  "auditType": "Full",
+  "datePerformed": {
+    "$date": "2025-07-28T00:00:00.000Z"
+  },
+  "performedBy": "inventoru manager",
+  "itemsChecked": 100,
+  "discrepancies": 0,
+  "status": "Completed",
+  "notes": "Fully functional",
+  "createdAt": {
+    "$date": "2025-07-28T05:00:39.823Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-28T05:00:39.823Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "66acfea30122233bc1234501"
+  },
+  "auditType": "Full",
+  "datePerformed": {
+    "$date": "2025-07-25T09:00:00.000Z"
+  },
+  "performedBy": "user_001",
+  "itemsChecked": 120,
+  "discrepancies": 1,
+  "status": "Completed",
+  "notes": "All in order except 1 missing cable.",
+  "createdAt": {
+    "$date": "2025-07-25T09:05:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-25T09:05:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "66acfea30122233bc1234502"
+  },
+  "auditType": "Spot",
+  "datePerformed": {
+    "$date": "2025-07-24T14:30:00.000Z"
+  },
+  "performedBy": "user_002",
+  "itemsChecked": 10,
+  "discrepancies": 0,
+  "status": "Completed",
+  "notes": "Quick spot check for ventilators.",
+  "createdAt": {
+    "$date": "2025-07-24T14:35:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-24T14:35:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "66acfea30122233bc1234503"
+  },
+  "auditType": "Partial",
+  "datePerformed": {
+    "$date": "2025-07-20T00:00:00.000Z"
+  },
+  "performedBy": "user_003",
+  "itemsChecked": 120,
+  "discrepancies": 8,
+  "status": "Completed",
+  "notes": "Two items under maintenance, one item damaged.",
+  "createdAt": {
+    "$date": "2025-08-06T12:48:14.377Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-06T12:48:14.377Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "66acfea30122233bc1234505"
+  },
+  "auditType": "Spot",
+  "datePerformed": {
+    "$date": "2025-06-30T08:30:00.000Z"
+  },
+  "performedBy": "user_005",
+  "itemsChecked": 5,
+  "discrepancies": 0,
+  "status": "Completed",
+  "notes": "All defibrillators accounted for.",
+  "createdAt": {
+    "$date": "2025-06-30T08:33:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-30T08:33:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6887042ea422abb0d03ebd8d"
+  },
+  "auditType": "Full",
+  "datePerformed": {
+    "$date": "2025-07-28T00:00:00.000Z"
+  },
+  "performedBy": "inventoru manager",
+  "itemsChecked": 267,
+  "discrepancies": 2,
+  "status": "Completed",
+  "notes": "267 items checked only 2 are not working",
+  "createdAt": {
+    "$date": "2025-07-28T07:37:43.293Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-28T07:37:43.293Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6887283b97b41e51c9a9b2fa"
+  },
+  "auditType": "Full",
+  "datePerformed": {
+    "$date": "2025-07-28T00:00:00.000Z"
+  },
+  "performedBy": "Inventory Manager",
+  "itemsChecked": 123,
+  "discrepancies": 1,
+  "status": "Completed",
+  "notes": "1 discrepancies found",
+  "createdAt": {
+    "$date": "2025-07-28T07:35:23.778Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-28T07:35:23.778Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68934eee0e4ddc5ac67b7bdf"
+  },
+  "auditType": "Full",
+  "datePerformed": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "performedBy": "Inventory Manager",
+  "itemsChecked": 120,
+  "discrepancies": 0,
+  "status": "Completed",
+  "notes": "",
+  "createdAt": {
+    "$date": "2025-08-06T12:47:42.393Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-06T12:47:42.393Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68999b19aacd02334256d828"
+  },
+  "auditType": "Full",
+  "datePerformed": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "performedBy": "Inventory Manager",
+  "itemsChecked": -76,
+  "discrepancies": 0,
+  "status": "Completed",
+  "notes": "",
+  "createdAt": {
+    "$date": "2025-08-11T07:26:17.403Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T07:26:17.403Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68999b3faacd02334256d829"
+  },
+  "auditType": "",
+  "datePerformed": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "performedBy": "Inventory Manager",
+  "itemsChecked": 5,
+  "discrepancies": 10,
+  "status": "Completed",
+  "notes": "",
+  "createdAt": {
+    "$date": "2025-08-11T07:26:55.510Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T07:26:55.510Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68999f32aacd02334256d82a"
+  },
+  "auditType": "Full",
+  "datePerformed": {
+    "$date": "2025-08-01T00:00:00.000Z"
+  },
+  "performedBy": "Inventory Manager",
+  "itemsChecked": 0,
+  "discrepancies": 0,
+  "status": "Completed",
+  "notes": "",
+  "createdAt": {
+    "$date": "2025-08-11T07:43:46.970Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T07:43:46.970Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6899a038aacd02334256d82b"
+  },
+  "auditType": "Partial",
+  "datePerformed": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "performedBy": "Inventory Manager",
+  "itemsChecked": 10,
+  "discrepancies": 0,
+  "status": "Completed",
+  "notes": "",
+  "createdAt": {
+    "$date": "2025-08-11T07:48:08.772Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T07:48:08.772Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6899a04eaacd02334256d82c"
+  },
+  "auditType": "Partial",
+  "datePerformed": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "performedBy": "Inventory Manager",
+  "itemsChecked": 20,
+  "discrepancies": 0,
+  "status": "Partial",
+  "notes": "",
+  "createdAt": {
+    "$date": "2025-08-11T07:48:30.289Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-11T07:48:30.289Z"
+  }
+}]

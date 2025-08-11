@@ -1,0 +1,12 @@
+[{
+  "_id": {
+    "$oid": "688c493d5a5e6373aed3f4e5"
+  },
+  "amount": 1000000000,
+  "remaining": 0,
+  "spent": 0,
+  "year": 2025,
+  "lastUpdated": {
+    "$date": "2025-08-06T07:14:40.515Z"
+  }
+}]

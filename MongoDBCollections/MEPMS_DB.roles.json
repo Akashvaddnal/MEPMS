@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "68820cf3253c94bebd318669"
+  },
+  "roleName": "Procurement Officer",
+  "description": "Manages procurement activities for medical equipment and supplies."
+},
+{
+  "_id": {
+    "$oid": "68820cf3253c94bebd31866a"
+  },
+  "roleName": "Biomedical Engineer",
+  "description": "Oversees the maintenance, repair, and safety of medical equipment."
+},
+{
+  "_id": {
+    "$oid": "68820cf3253c94bebd31866b"
+  },
+  "roleName": "Hospital Staff",
+  "description": "Clinical users who operate medical equipment and provide patient care."
+},
+{
+  "_id": {
+    "$oid": "68820cf3253c94bebd31866c"
+  },
+  "roleName": "Finance Team",
+  "description": "Handles budgeting, expense tracking, and financial approvals."
+},
+{
+  "_id": {
+    "$oid": "68820cf3253c94bebd31866d"
+  },
+  "roleName": "Inventory Manager",
+  "description": "Manages stock levels, inventory records, and equipment availability."
+},
+{
+  "_id": {
+    "$oid": "688c454a4e44ff2ba2f3c892"
+  },
+  "roleName": "System Administrator",
+  "description": "System Management"
+}]

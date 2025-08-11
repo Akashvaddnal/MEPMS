@@ -1,0 +1,2453 @@
+[{
+  "_id": {
+    "$oid": "68829b8581a72d1e51ddb1fd"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-07-24T20:45:57.824Z"
+  },
+  "details": "User Carlos updated by admin"
+},
+{
+  "_id": {
+    "$oid": "68829b8c81a72d1e51ddb1fe"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-07-24T20:46:04.136Z"
+  },
+  "details": "User Carlos updated by admin"
+},
+{
+  "_id": {
+    "$oid": "6883290be2f06faa2a07601c"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "CREATE_USER",
+  "timestamp": {
+    "$date": "2025-07-25T06:49:47.639Z"
+  },
+  "details": "User akshvl08 created by admin"
+},
+{
+  "_id": {
+    "$oid": "68832f2413c50f6ceb4f7aa8"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T07:15:48.083Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "68832f3313c50f6ceb4f7aa9"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T07:16:03.127Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "68832f3513c50f6ceb4f7aaa"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T07:16:05.981Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "68832fd713c50f6ceb4f7aab"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T07:18:47.612Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "6883302d13c50f6ceb4f7aac"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T07:20:13.617Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "688332c313c50f6ceb4f7aae"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T07:31:15.264Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "688333c213c50f6ceb4f7aaf"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T07:35:30.352Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "6883342013c50f6ceb4f7ab0"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T07:37:04.555Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "68833ada13c50f6ceb4f7ab1"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-07-25T08:05:46.611Z"
+  },
+  "details": "User akshvl08 updated by admin"
+},
+{
+  "_id": {
+    "$oid": "688351e34214ea5d6d015a01"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T09:44:03.077Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "688351f24214ea5d6d015a02"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T09:44:18.410Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "6883521e4214ea5d6d015a03"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T09:45:02.289Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "688353812932ff44db6f2caf"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T09:50:57.421Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "688354452932ff44db6f2cb0"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T09:54:13.439Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "688354b22932ff44db6f2cb1"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T09:56:02.785Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "6883563171d952dd33cdf4b5"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-07-25T10:02:25.656Z"
+  },
+  "details": "User akshvl08 updated by admin"
+},
+{
+  "_id": {
+    "$oid": "6883564d71d952dd33cdf4b6"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T10:02:53.344Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "68836585ea9f887cf39305c7"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T11:07:48.843Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "688365b5ea9f887cf39305c9"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "CREATE_USER",
+  "timestamp": {
+    "$date": "2025-07-25T11:08:37.984Z"
+  },
+  "details": "User Akash V L created by admin"
+},
+{
+  "_id": {
+    "$oid": "688365e4ea9f887cf39305ca"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T11:09:24.772Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "688366cdea9f887cf39305cb"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-07-25T11:13:17.326Z"
+  },
+  "details": "User Akash V L updated by admin"
+},
+{
+  "_id": {
+    "$oid": "68836755ea9f887cf39305cc"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T11:15:33.075Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "68837bb6ea9f887cf39305cd"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T12:42:30.022Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "68837d3cea9f887cf39305ce"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-07-25T12:49:00.777Z"
+  },
+  "details": "User Samuel updated by admin"
+},
+{
+  "_id": {
+    "$oid": "68837d66ea9f887cf39305cf"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T12:49:42.677Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6883810af0214e4734779486"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T13:05:13.663Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6883b9054f507bd685e4766e"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T17:04:04.521Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6883bdab4f507bd685e4766f"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-25T17:23:55.508Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "68845c451d75cd6b8f9d6fb9"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-26T04:40:37.356Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "68846b701d75cd6b8f9d6fba"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-26T05:45:19.985Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "68849a591d75cd6b8f9d6fbb"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-26T09:05:29.868Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "68849f751d75cd6b8f9d6fbc"
+  },
+  "user_id": "68849f7576114a6c04720c09",
+  "action": "REGISTER",
+  "timestamp": {
+    "$date": "2025-07-26T09:27:17.647Z"
+  },
+  "details": "User Akash V l registered"
+},
+{
+  "_id": {
+    "$oid": "6884a6fb1d75cd6b8f9d6fbd"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-26T09:59:23.457Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6885174c8aceee1e9d54f0ee"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-26T17:58:36.329Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6885f3a8584681f2c17c17c0"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T09:38:48.083Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6885f51a584681f2c17c17c1"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T09:44:58.897Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "688601d890088eadbdca6ce4"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T10:39:20.428Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "68863ec890088eadbdca6ce5"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T14:59:20.567Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6886421590088eadbdca6ce6"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T15:13:25.319Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6886426490088eadbdca6ce7"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T15:14:44.136Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6886429690088eadbdca6ce8"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T15:15:34.826Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "688648d990088eadbdca6ce9"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T15:42:17.053Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "688648e590088eadbdca6cea"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T15:42:29.647Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6886709590088eadbdca6ceb"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:31:48.953Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "68867122d356ee29b32fdd67"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:34:10.158Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "68867135d356ee29b32fdd68"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:34:29.125Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6886713ad356ee29b32fdd69"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:34:34.548Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "68867193d356ee29b32fdd6a"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:36:03.654Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "688671bed356ee29b32fdd6b"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-07-27T18:36:46.350Z"
+  },
+  "details": "User Neha updated by admin"
+},
+{
+  "_id": {
+    "$oid": "688671ced356ee29b32fdd6c"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:37:02.348Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "688671d8d356ee29b32fdd6d"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:37:12.192Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "6886722bd356ee29b32fdd6e"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:38:35.848Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "688673058729be7019ae1e29"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:42:12.799Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "688673cd8729be7019ae1e2a"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:45:33.085Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "6886741b8729be7019ae1e2b"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T18:46:50.996Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "68867c4a8729be7019ae1e2c"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T19:21:46.720Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "68867d2d8729be7019ae1e2d"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-27T19:25:33.928Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "688722a319bee348dd3e34c6"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T07:11:30.851Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "6887552619bee348dd3e34c7"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T10:47:02.313Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6887553419bee348dd3e34c8"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T10:47:16.173Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6887cf631246de4c8b36ef2a"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T19:28:35.185Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "6887d01c1246de4c8b36ef2b"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T19:31:40.800Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6887d0721246de4c8b36ef2c"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T19:33:06.639Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6887d0851246de4c8b36ef2d"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T19:33:25.330Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6887e1071246de4c8b36ef2e"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T20:43:51.048Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6887e12e1246de4c8b36ef2f"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-07-28T20:44:30.003Z"
+  },
+  "details": "User Akash updated by admin"
+},
+{
+  "_id": {
+    "$oid": "6887e13b1246de4c8b36ef30"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T20:44:43.131Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6887e1731246de4c8b36ef31"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T20:45:39.366Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6887e1991246de4c8b36ef32"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T20:46:17.387Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6887e1f81246de4c8b36ef33"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-28T20:47:52.353Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "688862434e08d6df8305ffbe"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T05:55:15.096Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "688863434e08d6df8305ffbf"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T05:59:31.176Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688863454e08d6df8305ffc0"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T05:59:33.593Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "68886c424e08d6df8305ffc1"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T06:37:54.807Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "68887a2d4e08d6df8305ffc2"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T07:37:17.612Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "68887e3c4e08d6df8305ffc3"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T07:54:36.313Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6888a02f4e08d6df8305ffc4"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T10:19:27.160Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6888add04e08d6df8305ffc5"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T11:17:36.432Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "688908e64e08d6df8305ffc6"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T17:46:14.227Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "688937444e08d6df8305ffc7"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-07-29T21:04:04.851Z"
+  },
+  "details": "User Lina updated by admin"
+},
+{
+  "_id": {
+    "$oid": "688937554e08d6df8305ffc8"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T21:04:21.323Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "688938184e08d6df8305ffc9"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-29T21:07:36.333Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889a8a60898aaffd070b335"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:07:49.882Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889a8e20898aaffd070b336"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:08:50.209Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889a9750898aaffd070b337"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:11:17.311Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889b03b0898aaffd070b338"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:40:11.217Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889b0730898aaffd070b339"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:41:07.167Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889b07e0898aaffd070b33a"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:41:18.407Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889b08b0898aaffd070b33b"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:41:31.493Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889b0b70898aaffd070b33c"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:42:15.047Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889b1500898aaffd070b33d"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:44:48.456Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889b18a0898aaffd070b33e"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:45:46.728Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889b2550898aaffd070b33f"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:49:09.215Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889b26e0898aaffd070b340"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T05:49:34.463Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6889b8960898aaffd070b341"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T06:15:50.671Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6889bba00898aaffd070b342"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T06:28:48.301Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6889bbbb0898aaffd070b343"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T06:29:15.951Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6889bd070898aaffd070b344"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T06:34:47.020Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6889bdd10898aaffd070b345"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T06:38:09.399Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "6889e1090898aaffd070b346"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T09:08:25.249Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6889fd130898aaffd070b347"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T11:08:03.628Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "688a00b90898aaffd070b348"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T11:23:37.146Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "688a41ead3d6673a082f7b5e"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T16:01:46.722Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "688a7b33d3d6673a082f7b5f"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T20:06:11.072Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "688a7c24d3d6673a082f7b60"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T20:10:12.633Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "688a7d82d3d6673a082f7b61"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T20:16:02.434Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "688a7e1bd3d6673a082f7b62"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-30T20:18:35.125Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "688af5710f68555fc4528f70"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T04:47:45.105Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "688afa810f68555fc4528f71"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T05:09:21.009Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "688bba8cb968d49888e2c5f1"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T18:48:44.662Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "688bbaaab968d49888e2c5f2"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T18:49:14.720Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "688bbafbb968d49888e2c5f3"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T18:50:35.608Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "688bbb0cb968d49888e2c5f4"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T18:50:52.556Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "688bbb7ab968d49888e2c5f5"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T18:52:42.958Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "688bbbc8b968d49888e2c5f6"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T18:54:00.029Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "688bbc13b968d49888e2c5f7"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T18:55:15.175Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "688bd5e8b968d49888e2c5f8"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-07-31T20:45:28.784Z"
+  },
+  "details": "User Carlos updated by admin"
+},
+{
+  "_id": {
+    "$oid": "688bd5f4b968d49888e2c5f9"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T20:45:40.571Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688bd602b968d49888e2c5fa"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T20:45:54.937Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688bd665b968d49888e2c5fb"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T20:47:33.522Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688bd75db968d49888e2c5fc"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T20:51:41.890Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688bd765b968d49888e2c5fd"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T20:51:49.290Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688bd7b8b968d49888e2c5fe"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T20:53:12.527Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688bdd10b968d49888e2c5ff"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-07-31T21:16:00.843Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688c97d24e44ff2ba2f3c893"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-01T10:32:49.988Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "688c9aa04e44ff2ba2f3c894"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-01T10:44:48.592Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "688ca69c4e44ff2ba2f3c895"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-01T11:35:56.574Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688e5c59bc274d5a046cafd9"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-02T18:43:37.108Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "688e5c96bc274d5a046cafda"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-02T18:44:38.561Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "688e5d45bc274d5a046cafdb"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-02T18:47:33.567Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "688e6513bc274d5a046cafdc"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-02T19:20:51.901Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "688e73edbc274d5a046cafdd"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-02T20:24:13.604Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "688e75f1bc274d5a046cafde"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-02T20:32:49.948Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688f45c1bc274d5a046cafdf"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-03T11:19:29.673Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "688f4cd8bc274d5a046cafe0"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-03T11:49:44.012Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "688fc989bc274d5a046cafe1"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-03T20:41:45.297Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "68903c2dbc274d5a046cafe2"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T04:50:53.708Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6890423bbc274d5a046cafe3"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T05:16:43.066Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "68904d3abc274d5a046cafe4"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T06:03:38.697Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "68904f4bbc274d5a046cafe5"
+  },
+  "user_id": "6883290be2f06faa2a07601b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T06:12:27.342Z"
+  },
+  "details": "User akshvl08 logged in"
+},
+{
+  "_id": {
+    "$oid": "68904f55bc274d5a046cafe6"
+  },
+  "user_id": "68849f7576114a6c04720c09",
+  "action": "DELETE_USER",
+  "timestamp": {
+    "$date": "2025-08-04T06:12:37.027Z"
+  },
+  "details": "User with id 68849f7576114a6c04720c09 deleted by admin"
+},
+{
+  "_id": {
+    "$oid": "68904fd4bc274d5a046cafe7"
+  },
+  "user_id": "68820f5b253c94bebd318679",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-08-04T06:14:44.303Z"
+  },
+  "details": "User Maya updated by admin"
+},
+{
+  "_id": {
+    "$oid": "68905002bc274d5a046cafe8"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T06:15:30.764Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "68905c0fbc274d5a046cafe9"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T07:06:55.694Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "68906612bc274d5a046cafea"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T07:49:38.657Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "68906803bc274d5a046cafeb"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T07:57:55.175Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "6890bea7f90160a07caade2b"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T14:07:35.135Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "6890beb6f90160a07caade2c"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T14:07:50.931Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "6890c212f90160a07caade2d"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T14:22:10.175Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6890c4aef90160a07caade2e"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-04T14:33:18.280Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "68919727f90160a07caade2f"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T05:31:19.608Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6891acc2f90160a07caade30"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T07:03:30.407Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "6891ae3df90160a07caade31"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T07:09:49.955Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "6891ef5cf90160a07caade32"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T11:47:40.490Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6891fdc7f90160a07caade33"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T12:49:11.552Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "68920d8e59e128258f8d3d7e"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T13:56:30.186Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6892444159e128258f8d3d7f"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T17:49:53.621Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "68924ba259e128258f8d3d80"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T18:21:22.263Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6892515859e128258f8d3d81"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T18:45:44.219Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "689254c059e128258f8d3d82"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T19:00:16.282Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6892596759e128258f8d3d83"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T19:20:07.874Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "6892771859e128258f8d3d84"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-05T21:26:48.804Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6892d94259e128258f8d3d85"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T04:25:38.603Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "689327267e2651ee54b4f8b7"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T09:57:58.651Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "6893294f7e2651ee54b4f8b8"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T10:07:11.718Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "689330907e2651ee54b4f8b9"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T10:38:08.765Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "689331f27e2651ee54b4f8ba"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T10:44:02.987Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "689336e17e2651ee54b4f8bb"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T11:05:05.189Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "68933c927e2651ee54b4f8bc"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T11:29:22.746Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "68933cf17e2651ee54b4f8bd"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T11:30:57.359Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6893453a7e2651ee54b4f8be"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T12:06:18.492Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6893472d7e2651ee54b4f8bf"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T12:14:37.948Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "689348a27e2651ee54b4f8c0"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T12:20:50.187Z"
+  },
+  "details": "User Carlos logged in"
+},
+{
+  "_id": {
+    "$oid": "6893497e7e2651ee54b4f8c1"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T12:24:30.031Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "68934aeb7e2651ee54b4f8c2"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T12:30:35.587Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "68934c407e2651ee54b4f8c3"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T12:36:16.025Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "68934dfe7e2651ee54b4f8c4"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-06T12:43:42.294Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "689454e5aac38e3c2e63d1fa"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-07T07:25:24.100Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "68972877aac38e3c2e63d1fb"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T10:52:39.879Z"
+  },
+  "details": "User Samuel logged in"
+},
+{
+  "_id": {
+    "$oid": "68972c50aac38e3c2e63d1fc"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T11:09:04.564Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "6897316daac38e3c2e63d1fd"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T11:30:53.475Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "689766c3aac38e3c2e63d1fe"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T15:18:27.659Z"
+  },
+  "details": "User Lina logged in"
+},
+{
+  "_id": {
+    "$oid": "68978734aac38e3c2e63d1ff"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T17:36:51.971Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "68978bc9aac38e3c2e63d200"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T17:56:25.002Z"
+  },
+  "details": "User Neha logged in"
+},
+{
+  "_id": {
+    "$oid": "68979219aac38e3c2e63d201"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T18:23:21.687Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6897923caac38e3c2e63d202"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-08-09T18:23:56.997Z"
+  },
+  "details": "User roopesh updated by admin"
+},
+{
+  "_id": {
+    "$oid": "6897924daac38e3c2e63d203"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-08-09T18:24:13.199Z"
+  },
+  "details": "User sunil updated by admin"
+},
+{
+  "_id": {
+    "$oid": "68979269aac38e3c2e63d204"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-08-09T18:24:41.227Z"
+  },
+  "details": "User Parvath updated by admin"
+},
+{
+  "_id": {
+    "$oid": "6897928eaac38e3c2e63d205"
+  },
+  "user_id": "68820f5b253c94bebd318679",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-08-09T18:25:18.474Z"
+  },
+  "details": "User Gurudeep updated by admin"
+},
+{
+  "_id": {
+    "$oid": "689792abaac38e3c2e63d206"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "UPDATE_USER",
+  "timestamp": {
+    "$date": "2025-08-09T18:25:47.564Z"
+  },
+  "details": "User Madhan updated by admin"
+},
+{
+  "_id": {
+    "$oid": "68979508aac38e3c2e63d207"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T18:35:52.986Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "68979674aac38e3c2e63d208"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T18:41:56.823Z"
+  },
+  "details": "User sunil logged in"
+},
+{
+  "_id": {
+    "$oid": "68979718aac38e3c2e63d209"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T18:44:40.490Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6897973caac38e3c2e63d20a"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T18:45:16.617Z"
+  },
+  "details": "User sunil logged in"
+},
+{
+  "_id": {
+    "$oid": "689799a9aac38e3c2e63d20b"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T18:55:37.175Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "68979a1caac38e3c2e63d20c"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T18:57:32.870Z"
+  },
+  "details": "User sunil logged in"
+},
+{
+  "_id": {
+    "$oid": "68979b5eaac38e3c2e63d20d"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T19:02:54.907Z"
+  },
+  "details": "User roopesh logged in"
+},
+{
+  "_id": {
+    "$oid": "68979ce1aac38e3c2e63d20e"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-09T19:09:21.813Z"
+  },
+  "details": "User Parvath logged in"
+},
+{
+  "_id": {
+    "$oid": "68986ddc3153718578610f3c"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T10:01:00.319Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "68987aac3153718578610f3d"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T10:55:40.143Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "68987b1f3153718578610f3e"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T10:57:35.032Z"
+  },
+  "details": "User roopesh logged in"
+},
+{
+  "_id": {
+    "$oid": "68987b493153718578610f3f"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T10:58:17.263Z"
+  },
+  "details": "User sunil logged in"
+},
+{
+  "_id": {
+    "$oid": "68987dd03153718578610f40"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T11:09:04.028Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "689880ea3153718578610f41"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T11:22:18.722Z"
+  },
+  "details": "User Madhan logged in"
+},
+{
+  "_id": {
+    "$oid": "689885013153718578610f42"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T11:39:45.601Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "689892de3153718578610f43"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T12:38:54.455Z"
+  },
+  "details": "User Parvath logged in"
+},
+{
+  "_id": {
+    "$oid": "6898b3d33153718578610f44"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T14:59:31.379Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6898b45d3153718578610f45"
+  },
+  "user_id": "688365b5ea9f887cf39305c8",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T15:01:49.323Z"
+  },
+  "details": "User Akash V L logged in"
+},
+{
+  "_id": {
+    "$oid": "6898b4e43153718578610f46"
+  },
+  "user_id": "68820f5b253c94bebd31867a",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T15:04:04.698Z"
+  },
+  "details": "User roopesh logged in"
+},
+{
+  "_id": {
+    "$oid": "6898b8c23153718578610f47"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T15:20:34.959Z"
+  },
+  "details": "User Madhan logged in"
+},
+{
+  "_id": {
+    "$oid": "6898b9f0fe4f24d5412ee977"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T15:25:35.940Z"
+  },
+  "details": "User Madhan logged in"
+},
+{
+  "_id": {
+    "$oid": "6898bb15fe4f24d5412ee978"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T15:30:29.715Z"
+  },
+  "details": "User Madhan logged in"
+},
+{
+  "_id": {
+    "$oid": "6898bdaafe4f24d5412ee979"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T15:41:30.897Z"
+  },
+  "details": "User Parvath logged in"
+},
+{
+  "_id": {
+    "$oid": "6898c1a1fe4f24d5412ee97a"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T15:58:25.632Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "6898c215fe4f24d5412ee97b"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T16:00:21.288Z"
+  },
+  "details": "User sunil logged in"
+},
+{
+  "_id": {
+    "$oid": "6898c257fe4f24d5412ee97c"
+  },
+  "user_id": "68820f5b253c94bebd318678",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-10T16:01:27.033Z"
+  },
+  "details": "User Akash logged in"
+},
+{
+  "_id": {
+    "$oid": "689993fbfe4f24d5412ee97d"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-11T06:55:55.384Z"
+  },
+  "details": "User Parvath logged in"
+},
+{
+  "_id": {
+    "$oid": "68999443fe4f24d5412ee97e"
+  },
+  "user_id": "68820f5b253c94bebd31867c",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-11T06:57:07.685Z"
+  },
+  "details": "User Parvath logged in"
+},
+{
+  "_id": {
+    "$oid": "6899b093fe4f24d5412ee97f"
+  },
+  "user_id": "68820f5b253c94bebd31867d",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-11T08:57:55.213Z"
+  },
+  "details": "User Madhan logged in"
+},
+{
+  "_id": {
+    "$oid": "6899b09dfe4f24d5412ee980"
+  },
+  "user_id": "68820f5b253c94bebd31867b",
+  "action": "LOGIN",
+  "timestamp": {
+    "$date": "2025-08-11T08:58:05.907Z"
+  },
+  "details": "User sunil logged in"
+}]

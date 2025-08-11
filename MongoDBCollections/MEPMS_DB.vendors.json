@@ -1,0 +1,139 @@
+[{
+  "_id": "vendor_001",
+  "name": "MedTech Supplies Ltd",
+  "contact_person": "Shiva Prasad",
+  "email": "shiva@medtech.com",
+  "phone": "+91-9876543210",
+  "address": "Sector 62, Bengaluru",
+  "equipment_provided": [
+    "eqp_001",
+    "eqp_002",
+    "eqp_003",
+    "eqp_008",
+    "eqp_004"
+  ]
+},
+{
+  "_id": "vendor_002",
+  "name": "Diagnostic Solutions Inc",
+  "contact_person": "Priya Sharma",
+  "email": "priya@diagnostics.com",
+  "phone": "+91-8765432109",
+  "address": "Hitech City, Hyderabad",
+  "equipment_provided": [
+    "eqp_004",
+    "eqp_005"
+  ]
+},
+{
+  "_id": "vendor_003",
+  "name": "TheraMed Devices",
+  "contact_person": "Rahul Verma",
+  "email": "rahul@theramed.com",
+  "phone": "+91-7654321098",
+  "address": "Whitefield, Bengaluru",
+  "equipment_provided": [
+    "eqp_006",
+    "eqp_007"
+  ]
+},
+{
+  "_id": "vendor_004",
+  "name": "Global Health Tech",
+  "contact_person": "Anjali Patel",
+  "email": "anjali@globalhealth.com",
+  "phone": "+91-6543210987",
+  "address": "Andheri East, Mumbai",
+  "equipment_provided": [
+    "eqp_008"
+  ]
+},
+{
+  "_id": "vendor_005",
+  "name": "Precision Medical Systems",
+  "contact_person": "Arun Kumar",
+  "email": "arun@precisionmed.com",
+  "phone": "9432109876",
+  "address": "Salt Lake, Kolkata",
+  "equipment_provided": [
+    "eqp_009",
+    "eqp_010",
+    "eqp_001"
+  ]
+},
+{
+  "_id": "vendor_006",
+  "name": "Advanced Care Technologies",
+  "contact_person": "Neha Gupta",
+  "email": "neha@advancedcare.com",
+  "phone": "+91-8321098765",
+  "address": "Gachibowli, Hyderabad",
+  "equipment_provided": [
+    "eqp_011"
+  ]
+},
+{
+  "_id": "vendor_007",
+  "name": "LifeLine Medical",
+  "contact_person": "Vikram Singh",
+  "email": "vikram@lifeline.com",
+  "phone": "+91-7210987654",
+  "address": "Baner, Pune",
+  "equipment_provided": [
+    "eqp_012",
+    "eqp_013"
+  ]
+},
+{
+  "_id": "vendor_008",
+  "name": "ScanTech Imaging",
+  "contact_person": "Meera Nair",
+  "email": "meera@scantech.com",
+  "phone": "+91-6109876543",
+  "address": "Electronic City, Bengaluru",
+  "equipment_provided": [
+    "eqp_014"
+  ]
+},
+{
+  "_id": "vendor_009",
+  "name": "Surgical Equipment Co",
+  "contact_person": "Rajesh Iyer",
+  "email": "rajesh@surgical.com",
+  "phone": "+91-5098765432",
+  "address": "Thane West, Mumbai",
+  "equipment_provided": [
+    "eqp_015",
+    "eqp_016"
+  ]
+},
+{
+  "_id": "vendor_010",
+  "name": "BioMed Instruments",
+  "contact_person": "Sunita Reddy",
+  "email": "sunita@biomed.com",
+  "phone": "+91-4987654321",
+  "address": "DLF Cyber City, Gurgaon",
+  "equipment_provided": [
+    "eqp_017",
+    "eqp_018",
+    "eqp_019"
+  ]
+},
+{
+  "_id": "undefined",
+  "name": "Medtech Solutions",
+  "contact_person": "Dr. Ram Bhatt",
+  "email": "akashvadnal699@gmail.com",
+  "phone": "9876512345",
+  "address": "bengalurur",
+  "equipment_provided": [
+    "eqp_001",
+    "eqp_002",
+    "eqp_003",
+    "eqp_004",
+    "eqp_005",
+    "eqp_006",
+    "eqp_007"
+  ]
+}]

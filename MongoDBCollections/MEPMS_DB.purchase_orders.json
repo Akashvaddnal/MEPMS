@@ -1,0 +1,879 @@
+[{
+  "_id": "po_001",
+  "po_number": "PO-2025-001",
+  "date_issued": {
+    "$date": "2025-01-10T00:00:00.000Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "user_001",
+  "total_amount": 3500000,
+  "items": [
+    {
+      "equipment_id": "eqp_001",
+      "quantity": 7,
+      "unit_price": 500000,
+      "total": 0
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-02-15T00:00:00.000Z"
+  },
+  "payment_status": "Paid",
+  "notes": "N/A"
+},
+{
+  "_id": {
+    "$oid": "68851e99eb9ede6682ed6a30"
+  },
+  "po_number": "PO-20250726-311",
+  "date_issued": {
+    "$date": "2025-07-26T18:28:57.677Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "XYZ Hospital",
+  "total_amount": 1750000,
+  "items": [
+    {
+      "equipment_id": "eqp_001",
+      "quantity": 5,
+      "unit_price": 250000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-10-14T18:30:00.000Z"
+  },
+  "payment_status": "Pending",
+  "priority": "Normal",
+  "notes": "nothing"
+},
+{
+  "_id": {
+    "$oid": "68851e99eb9ede6682ed6a31"
+  },
+  "po_number": "PO-20250726-715",
+  "date_issued": {
+    "$date": "2025-07-26T10:15:00.000Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_002",
+  "requested_by": "XYZ Hospital",
+  "total_amount": 1800000,
+  "items": [
+    {
+      "equipment_id": "eqp_004",
+      "quantity": 3,
+      "unit_price": 600000,
+      "total": 0
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-15T12:00:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Medium",
+  "notes": "Urgent delivery required"
+},
+{
+  "_id": {
+    "$oid": "68851e99eb9ede6682ed6a32"
+  },
+  "po_number": "PO-20250726-716",
+  "date_issued": {
+    "$date": "2025-07-26T11:30:00.000Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_003",
+  "requested_by": "XYZ Hospital",
+  "total_amount": 3200000,
+  "items": [
+    {
+      "equipment_id": "eqp_006",
+      "quantity": 2,
+      "unit_price": 1600000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-10T10:00:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "High",
+  "notes": "Includes installation"
+},
+{
+  "_id": {
+    "$oid": "688542e03f6fcc89ab1db6aa"
+  },
+  "po_number": "PO-20250727-114",
+  "date_issued": {
+    "$date": "2025-07-26T21:03:36.595Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_003",
+  "requested_by": "XYZ Hospital",
+  "total_amount": 2500000,
+  "items": [
+    {
+      "equipment_id": "eqp_006",
+      "quantity": 5,
+      "unit_price": 500000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-13T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "High",
+  "notes": "insatllation required"
+},
+{
+  "_id": {
+    "$oid": "6886118a1f364abc2dcc4f98"
+  },
+  "po_number": "PO-20250727-014",
+  "date_issued": {
+    "$date": "2025-07-27T11:45:09.236Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "XYZ Hospital",
+  "total_amount": 2500000,
+  "items": [
+    {
+      "equipment_id": "eqp_001",
+      "quantity": 5,
+      "unit_price": 500000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-28T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "High",
+  "notes": "nothing"
+},
+{
+  "_id": {
+    "$oid": "688766e2bb8dc82d035f7379"
+  },
+  "po_number": "PO-20250727-803",
+  "date_issued": {
+    "$date": "2025-07-27T11:45:09.236Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_005",
+  "requested_by": "XYZ Hospital",
+  "total_amount": 1074999.96,
+  "items": [
+    {
+      "equipment_id": "eqp_010",
+      "quantity": 3,
+      "unit_price": 25000
+    },
+    {
+      "equipment_id": "eqp_009",
+      "quantity": 4,
+      "unit_price": 249999.99
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-28T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "High",
+  "notes": "nothing"
+},
+{
+  "_id": {
+    "$oid": "68876715bb8dc82d035f7381"
+  },
+  "po_number": "PO-20250728-117",
+  "date_issued": {
+    "$date": "2025-07-28T10:59:51.187Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "XYZ Hospital",
+  "total_amount": 1500000,
+  "items": [
+    {
+      "equipment_id": "eqp_002",
+      "quantity": 3,
+      "unit_price": 500000,
+      "total": 0
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-07-30T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "High"
+},
+{
+  "_id": {
+    "$oid": "6888ae2af3dd6e34f5471fdc"
+  },
+  "po_number": "PO-20250729-553",
+  "date_issued": {
+    "$date": "2025-07-29T11:17:42.433Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_002",
+  "requested_by": "XYZ Hospital",
+  "total_amount": 250000000,
+  "items": [
+    {
+      "equipment_id": "eqp_004",
+      "quantity": 5,
+      "unit_price": 50000000,
+      "total": 0
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-02T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "High"
+},
+{
+  "_id": {
+    "$oid": "688f854647be2f662cbf6053"
+  },
+  "po_number": "PO-2025-08-03T15:50:30.630826100Z-846",
+  "date_issued": {
+    "$date": "2025-08-03T15:49:47.946Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_007",
+  "requested_by": "saljn",
+  "total_amount": 4000000,
+  "items": [
+    {
+      "equipment_id": "eqp_013",
+      "quantity": 4,
+      "unit_price": 1000000,
+      "total": 0
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-09-17T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "High",
+  "notes": "askklkqe"
+},
+{
+  "_id": {
+    "$oid": "688f85bd47be2f662cbf6057"
+  },
+  "po_number": "PO-20250803212229-283",
+  "date_issued": {
+    "$date": "2025-08-03T15:51:41.507Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "asa",
+  "total_amount": 500000,
+  "items": [
+    {
+      "equipment_id": "eqp_002",
+      "quantity": 1,
+      "unit_price": 500000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-10-14T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": "sxXxsa"
+},
+{
+  "_id": {
+    "$oid": "688f9cb047be2f662cbf605d"
+  },
+  "po_number": "PO-20250803230024-674",
+  "date_issued": {
+    "$date": "2025-08-03T17:29:41.170Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "saljn",
+  "total_amount": 3500000,
+  "items": [
+    {
+      "equipment_id": "eqp_008",
+      "quantity": 7,
+      "unit_price": 500000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-09-08T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": "dsd"
+},
+{
+  "_id": {
+    "$oid": "688f9fea47be2f662cbf6065"
+  },
+  "po_number": "PO-20250803231410-719",
+  "date_issued": {
+    "$date": "2025-08-03T17:43:45.261Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_008",
+  "requested_by": "saljn",
+  "total_amount": 1960000,
+  "items": [
+    {
+      "equipment_id": "eqp_014",
+      "quantity": 4,
+      "unit_price": 490000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-09-09T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6890cbafa9a4cf50b40af8dd"
+  },
+  "po_number": "PO-20250804203311-831",
+  "date_issued": {
+    "$date": "2025-08-04T14:59:59.887Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "sdfs",
+  "total_amount": 4500000,
+  "items": [
+    {
+      "equipment_id": "eqp_002",
+      "quantity": 4,
+      "unit_price": 500000,
+      "total": 0
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-20T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": "asdsa"
+},
+{
+  "_id": {
+    "$oid": "6891ae62a9a4cf50b40af8e5"
+  },
+  "po_number": "PO-20250805124026-513",
+  "date_issued": {
+    "$date": "2025-08-05T07:09:57.627Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_002",
+  "requested_by": "saljn",
+  "total_amount": 100000,
+  "items": [
+    {
+      "equipment_id": "eqp_005",
+      "quantity": 4,
+      "unit_price": 25000,
+      "total": 0
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-09-15T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": "xcsd"
+},
+{
+  "_id": {
+    "$oid": "6891b2b7a9a4cf50b40af8ea"
+  },
+  "po_number": "PO-20250805125855-516",
+  "date_issued": {
+    "$date": "2025-08-05T07:28:30.894Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_006",
+  "requested_by": "ad",
+  "total_amount": 200000,
+  "items": [
+    {
+      "equipment_id": "eqp_011",
+      "quantity": 4,
+      "unit_price": 50000,
+      "total": 0
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-21T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal"
+},
+{
+  "_id": {
+    "$oid": "6891b670a9a4cf50b40af8ef"
+  },
+  "po_number": "PO-20250805131448-722",
+  "date_issued": {
+    "$date": "2025-08-05T07:44:03.362Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "saljn",
+  "total_amount": 950000,
+  "items": [
+    {
+      "equipment_id": "eqp_008",
+      "quantity": 3,
+      "unit_price": 250000,
+      "total": 0
+    },
+    {
+      "equipment_id": "eqp_001",
+      "quantity": 4,
+      "unit_price": 50000,
+      "total": 0
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-21T18:30:00.000Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": "N/A"
+},
+{
+  "_id": {
+    "$oid": "68932ab5cc2c09769db9aed2"
+  },
+  "po_number": "PO-20250806154309-560",
+  "date_issued": {
+    "$date": "2025-08-06T10:08:21.568Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_002",
+  "requested_by": "EMP003",
+  "total_amount": 25000000,
+  "items": [
+    {
+      "equipment_id": "eqp_004",
+      "quantity": 5,
+      "unit_price": 5000000,
+      "total": 25000000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-13T10:08:21.568Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "68932b59cc2c09769db9aed5"
+  },
+  "po_number": "PO-20250806154553-238",
+  "date_issued": {
+    "$date": "2025-08-06T10:15:10.240Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_002",
+  "requested_by": "EMP003",
+  "total_amount": 3600000,
+  "items": [
+    {
+      "equipment_id": "eqp_005",
+      "quantity": 9,
+      "unit_price": 400000,
+      "total": 3600000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-13T10:15:10.240Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "6893486acc2c09769db9aeda"
+  },
+  "po_number": "PO-20250806174954-499",
+  "date_issued": {
+    "$date": "2025-08-06T12:18:44.953Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "EMP003",
+  "total_amount": 2500000,
+  "items": [
+    {
+      "equipment_id": "eqp_003",
+      "quantity": 5,
+      "unit_price": 500000,
+      "total": 2500000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-09-17T12:18:44.953Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "6898b9d53a11dfed3c00876d"
+  },
+  "po_number": "PO-20250810205509-285",
+  "date_issued": {
+    "$date": "2025-08-10T15:24:53.202Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_002",
+  "requested_by": "EMP003",
+  "total_amount": 50000,
+  "items": [
+    {
+      "equipment_id": "eqp_004",
+      "quantity": 1,
+      "unit_price": 50000,
+      "total": 50000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-17T15:24:53.202Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": "n/A"
+},
+{
+  "_id": {
+    "$oid": "6898bb573a11dfed3c008772"
+  },
+  "po_number": "PO-20250810210135-872",
+  "date_issued": {
+    "$date": "2025-08-10T15:31:14.182Z"
+  },
+  "status": "Rejected",
+  "vendor_id": "vendor_007",
+  "requested_by": "Procurement Officer",
+  "total_amount": 125000,
+  "items": [
+    {
+      "equipment_id": "eqp_013",
+      "quantity": 5,
+      "unit_price": 25000,
+      "total": 125000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-21T15:31:14.182Z"
+  },
+  "payment_status": "Pending",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "6898bc733a11dfed3c008775"
+  },
+  "po_number": "PO-20250810210619-918",
+  "date_issued": {
+    "$date": "2025-08-10T15:35:22.290Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "Procurement Officer",
+  "total_amount": 125000,
+  "items": [
+    {
+      "equipment_id": "eqp_001",
+      "quantity": 5,
+      "unit_price": 25000,
+      "total": 125000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-17T15:35:22.290Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "6898bd3e3a11dfed3c008779"
+  },
+  "po_number": "PO-20250810210942-051",
+  "date_issued": {
+    "$date": "2025-08-10T15:39:28.803Z"
+  },
+  "status": "Paid",
+  "vendor_id": "vendor_001",
+  "requested_by": "Procurement Officer",
+  "total_amount": 1250000,
+  "items": [
+    {
+      "equipment_id": "eqp_001",
+      "quantity": 5,
+      "unit_price": 250000,
+      "total": 1250000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-17T15:39:28.803Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "6898bfb03a11dfed3c00877f"
+  },
+  "po_number": "PO-20250810212008-810",
+  "date_issued": {
+    "$date": "2025-08-10T15:49:53.654Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_008",
+  "requested_by": "Procurement Officer",
+  "total_amount": 125000,
+  "items": [
+    {
+      "equipment_id": "eqp_014",
+      "quantity": 5,
+      "unit_price": 25000,
+      "total": 125000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-17T15:49:53.654Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "689973d03a11dfed3c008786"
+  },
+  "po_number": "PO-20250811100840-908",
+  "date_issued": {
+    "$date": "2025-08-11T04:38:09.084Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "Procurement Officer",
+  "total_amount": 200000,
+  "items": [
+    {
+      "equipment_id": "eqp_008",
+      "quantity": 5,
+      "unit_price": 40000,
+      "total": 200000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-18T04:38:09.084Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "689978da3a11dfed3c00878d"
+  },
+  "po_number": "PO-20250811103010-008",
+  "date_issued": {
+    "$date": "2025-08-11T04:59:46.525Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "Procurement Officer",
+  "total_amount": 150000,
+  "items": [
+    {
+      "equipment_id": "eqp_001",
+      "quantity": 5,
+      "unit_price": 30000,
+      "total": 150000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-18T04:59:46.525Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "689979df3a11dfed3c008790"
+  },
+  "po_number": "PO-20250811103431-743",
+  "date_issued": {
+    "$date": "2025-08-11T05:02:41.864Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_001",
+  "requested_by": "Procurement Officer",
+  "total_amount": 435000,
+  "items": [
+    {
+      "equipment_id": "eqp_001",
+      "quantity": 4,
+      "unit_price": 40000,
+      "total": 160000
+    },
+    {
+      "equipment_id": "eqp_002",
+      "quantity": 5,
+      "unit_price": 30000,
+      "total": 150000
+    },
+    {
+      "equipment_id": "eqp_003",
+      "quantity": 5,
+      "unit_price": 25000,
+      "total": 125000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-18T05:02:41.864Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "6899802e3a11dfed3c00879d"
+  },
+  "po_number": "PO-20250811110126-564",
+  "date_issued": {
+    "$date": "2025-08-11T05:30:51.421Z"
+  },
+  "status": "Paid",
+  "vendor_id": "vendor_008",
+  "requested_by": "Procurement Officer",
+  "total_amount": 1000000,
+  "items": [
+    {
+      "equipment_id": "eqp_014",
+      "quantity": 10,
+      "unit_price": 400000,
+      "total": 4000000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-18T05:30:51.421Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "68998b1c3a11dfed3c0087a3"
+  },
+  "po_number": "PO-20250811114804-423",
+  "date_issued": {
+    "$date": "2025-08-11T06:17:49.443Z"
+  },
+  "status": "Paid",
+  "vendor_id": "vendor_004",
+  "requested_by": "Procurement Officer",
+  "total_amount": 200000,
+  "items": [
+    {
+      "equipment_id": "eqp_008",
+      "quantity": 4,
+      "unit_price": 50000,
+      "total": 200000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-18T06:17:49.443Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "689999443a11dfed3c0087a8"
+  },
+  "po_number": "PO-20250811124828-417",
+  "date_issued": {
+    "$date": "2025-08-11T07:18:15.519Z"
+  },
+  "status": "Completed",
+  "vendor_id": "vendor_004",
+  "requested_by": "Procurement Officer",
+  "total_amount": 250000,
+  "items": [
+    {
+      "equipment_id": "eqp_008",
+      "quantity": 5,
+      "unit_price": 50000,
+      "total": 250000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-18T07:18:15.519Z"
+  },
+  "payment_status": "Paid",
+  "priority": "Normal",
+  "notes": ""
+},
+{
+  "_id": {
+    "$oid": "6899ba3c3a11dfed3c0087b0"
+  },
+  "po_number": "PO-20250811150908-882",
+  "date_issued": {
+    "$date": "2025-08-11T09:38:40.819Z"
+  },
+  "status": "Pending",
+  "vendor_id": "vendor_002",
+  "requested_by": "Procurement Officer",
+  "approved_by": "",
+  "total_amount": 195000,
+  "items": [
+    {
+      "equipment_id": "eqp_005",
+      "quantity": 4,
+      "unit_price": 30000,
+      "total": 120000
+    },
+    {
+      "equipment_id": "eqp_004",
+      "quantity": 3,
+      "unit_price": 25000,
+      "total": 75000
+    }
+  ],
+  "delivery_date": {
+    "$date": "2025-08-18T09:38:40.819Z"
+  },
+  "payment_status": "Pending",
+  "priority": "Normal",
+  "notes": ""
+}]

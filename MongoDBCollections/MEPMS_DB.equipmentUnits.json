@@ -1,0 +1,932 @@
+[{
+  "_id": {
+    "$oid": "6891a3b6ea064b813f9a194b"
+  },
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_001",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2023-01-10T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": {
+    "$oid": "6891ad230d56945af9eee02b"
+  },
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_002",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": {
+    "$oid": "6891b1a80d56945af9eee02c"
+  },
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891b1a80d56945af9eee02d"
+  },
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_003",
+  "location": "Room 1",
+  "status": "Unavailable",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": {
+    "$oid": "6891b1a80d56945af9eee02e"
+  },
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_003",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": {
+    "$oid": "6891b1a80d56945af9eee02f"
+  },
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891b2280d56945af9eee030"
+  },
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891b2280d56945af9eee032"
+  },
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891b2280d56945af9eee031"
+  },
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891b2280d56945af9eee033"
+  },
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891b3180d56945af9eee035"
+  },
+  "equipmentUnitId": "eqp_011",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891b3180d56945af9eee036"
+  },
+  "equipmentUnitId": "eqp_011",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891b3180d56945af9eee037"
+  },
+  "equipmentUnitId": "eqp_011",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891b3180d56945af9eee038"
+  },
+  "equipmentUnitId": "eqp_011",
+  "departmentId": "dept_003",
+  "location": "Room 2",
+  "status": "Unavailable",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-2-1754380133884",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_003",
+  "location": "Room 3",
+  "status": "Unavailable",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_001-3-1754380133885",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_003",
+  "location": "Room 3",
+  "status": "Unavailable",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_001-1-1754380133884",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_005",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_001-4-1754380133885",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_004",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_008-1-1754380134195",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": "eqp_008-3-1754380134196",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_005",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-2-1754380134196",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_005",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891b81b46970d88b137c8b4"
+  },
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6891be7c46970d88b137c8b5"
+  },
+  "equipmentUnitId": "eqp_018",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": "eqp_004-1754397766003",
+  "equipmentUnitId": "eqp_004",
+  "departmentId": "dept_003",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-05T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_004-3-1754476130024",
+  "equipmentUnitId": "eqp_004",
+  "departmentId": "dept_inventory",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_004-2-1754476130024",
+  "equipmentUnitId": "eqp_004",
+  "departmentId": "dept_inventory",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_004-5-1754476130025",
+  "equipmentUnitId": "eqp_004",
+  "departmentId": "dept_inventory",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_004-4-1754476130025",
+  "equipmentUnitId": "eqp_004",
+  "departmentId": "dept_inventory",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_004-1-1754476130023",
+  "equipmentUnitId": "eqp_004",
+  "departmentId": "dept_inventory",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_003-3-1754483115977",
+  "equipmentUnitId": "eqp_003",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_003-5-1754483115977",
+  "equipmentUnitId": "eqp_003",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_003-2-1754483115976",
+  "equipmentUnitId": "eqp_003",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_003-4-1754483115977",
+  "equipmentUnitId": "eqp_003",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_003-1-1754483115975",
+  "equipmentUnitId": "eqp_003",
+  "departmentId": "dept_inventory",
+  "location": "Room 1",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-06T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_014-4-1754841101489",
+  "equipmentUnitId": "eqp_014",
+  "departmentId": "dept_inventory",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-10T00:00:00.000Z"
+  },
+  "lifeCycle": true
+},
+{
+  "_id": "eqp_014-2-1754841101487",
+  "equipmentUnitId": "eqp_014",
+  "departmentId": "dept_inventory",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-10T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_014-1-1754841101485",
+  "equipmentUnitId": "eqp_014",
+  "departmentId": "dept_001",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-10T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_014-3-1754841101488",
+  "equipmentUnitId": "eqp_014",
+  "departmentId": "dept_inventory",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-10T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_014-5-1754841101490",
+  "equipmentUnitId": "eqp_014",
+  "departmentId": "dept_002",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-10T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-1-1754887590554",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-2-1754887590556",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-5-1754887590558",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-3-1754887590557",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-4-1754887590558",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_004-1-1754887624437",
+  "equipmentUnitId": "eqp_004",
+  "departmentId": "dept_002",
+  "location": "Emergency Ward",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-.rb-1754888036069",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_001",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-.du-1754888036069",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_001",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-.1c-1754888036068",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_001",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-.ee-1754888036069",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_001",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-.pw-1754888036070",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_001",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-.tm-1754888830175",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-.26-1754888830174",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-.5u-1754888830172",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-.hv-1754888830174",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_003-.s7-1754888830279",
+  "equipmentUnitId": "eqp_003",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_003-.1c-1754888830279",
+  "equipmentUnitId": "eqp_003",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_003-.nx-1754888830280",
+  "equipmentUnitId": "eqp_003",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_003-.nm-1754888830280",
+  "equipmentUnitId": "eqp_003",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_003-.9h-1754888830280",
+  "equipmentUnitId": "eqp_003",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_002-.5y-1754888830350",
+  "equipmentUnitId": "eqp_002",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_002-.ti-1754888830350",
+  "equipmentUnitId": "eqp_002",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_002-.6r-1754888830350",
+  "equipmentUnitId": "eqp_002",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_002-.us-1754888830350",
+  "equipmentUnitId": "eqp_002",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_002-.gc-1754888830351",
+  "equipmentUnitId": "eqp_002",
+  "departmentId": "dept_inventory",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-.zq-1754893730675",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_004",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-.c0-1754893730675",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_004",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-.o6-1754893730673",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_004",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-.me-1754893730675",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_004",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_001-.8o-1754893730675",
+  "equipmentUnitId": "eqp_001",
+  "departmentId": "dept_005",
+  "location": "Room 4",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-.11-1754896918131",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_002",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-.89-1754896918132",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_002",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-.xw-1754896918132",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_002",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-.0j-1754896918131",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_002",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_008-.kl-1754896918132",
+  "equipmentUnitId": "eqp_008",
+  "departmentId": "dept_002",
+  "location": "Room 3",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_005-.64-1754905039364",
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_005-.d0-1754905039367",
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_005-.h0-1754905039362",
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_005-.xq-1754905039363",
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_005-.gy-1754905039363",
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_005-.dn-1754905039364",
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_005-.vm-1754905039365",
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_005-.wx-1754905039366",
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+},
+{
+  "_id": "eqp_005-.l2-1754905039365",
+  "equipmentUnitId": "eqp_005",
+  "departmentId": "dept_inventory",
+  "location": "Room 2",
+  "status": "available",
+  "purchaseDate": {
+    "$date": "2025-08-11T00:00:00.000Z"
+  },
+  "lifeCycle": false
+}]
